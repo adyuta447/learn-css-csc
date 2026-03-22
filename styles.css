@@ -93,16 +93,12 @@ code {
   border-radius: var(--radius-sm);
   font-size: 0.9em;
 }
-
-/* Container */
 .container {
   max-width: 1200px;
   margin: 0 auto;
   padding: 0 var(--spacing-lg);
   width: 100%;
 }
-
-/* Meta Text */
 .meta {
   font-size: 0.875rem;
   color: #666666;
@@ -111,8 +107,6 @@ code {
   font-weight: 500;
   margin-bottom: var(--spacing-sm);
 }
-
-/* Links */
 a {
   color: #000000;
   text-decoration: none;
