@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Semantic HTML</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container">
+        <div>
+          <p class="meta">Contoh halaman</p>
+          <strong>Semantic HTML</strong>
+        </div>
+
+        <nav aria-label="Navigasi utama">
+          <ul>
+            <li><a href="#beranda">Beranda</a></li>
+            <li><a href="#artikel">Artikel</a></li>
+            <li><a href="#tentang">Tentang</a></li>
+            <li><a href="#kontak">Kontak</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero" id="beranda" aria-labelledby="judul-utama">
+        <div class="container">
+          <div class="panel">
+            <p class="meta">
+              Struktur yang lebih bermakna untuk browser dan pembaca layar
+            </p>
+            <h1 id="judul-utama">
+              Halaman ini dibangun dengan elemen HTML semantik.
+            </h1>
+            <p>
+              Struktur semantik membantu mesin pencari, teknologi bantu, dan
+              developer memahami peran tiap bagian halaman tanpa harus menebak
+              dari class saja.
+            </p>
+            <a class="cta" href="#artikel">Lihat Contoh Bagian</a>
+          </div>
+
+          <aside aria-labelledby="ringkasan">
+            <h2 id="ringkasan">Ringkasan</h2>
+            <p>
+              Elemen yang dipakai di halaman ini meliputi <code>header</code>,
+              <code>nav</code>, <code>main</code>, <code>section</code>,
+              <code>article</code>, <code>aside</code>, dan <code>footer</code>.
+            </p>
+          </aside>
+        </div>
+      </section>
+
+      <section class="content" id="artikel" aria-labelledby="judul-artikel">
+        <div class="container">
+          <div class="articles">
+            <h2 id="judul-artikel">Contoh Konten Utama</h2>
+
+            <article>
+              <header>
+                <p class="meta">Artikel 1</p>
+                <h3>Mengapa semantic HTML penting?</h3>
+              </header>
+              <p>
+                Dengan markup yang jelas, struktur dokumen jadi lebih mudah
+                dipahami oleh pembaca layar, crawler, dan tim yang mengembangkan
+                halaman tersebut.
+              </p>
+            </article>
+
+            <article>
+              <header>
+                <p class="meta">Artikel 2</p>
+                <h3>Kapan memakai section dan article?</h3>
+              </header>
+              <p>
+                <code>section</code> dipakai untuk mengelompokkan bagian bertema
+                sama, sedangkan <code>article</code> cocok untuk konten mandiri
+                seperti berita, posting blog, atau kartu informasi yang bisa
+                berdiri sendiri.
+              </p>
+            </article>
+          </div>
+
+          <aside id="tentang" aria-labelledby="judul-tentang">
+            <h2 id="judul-tentang">Tentang Halaman</h2>
+            <p>
+              Ini adalah template sederhana yang bisa kamu kembangkan menjadi
+              landing page, blog, atau company profile tanpa kehilangan struktur
+              semantik dasarnya.
+            </p>
+          </aside>
+        </div>
+      </section>
+    </main>
+
+    <footer id="kontak">
+      <div class="container">
+        <p>Kontak: hello@example.com</p>
+        <p>&copy; 2026 Semantic HTML Demo</p>
+      </div>
+    </footer>
+  </body>
+</html>
